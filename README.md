@@ -66,3 +66,4 @@ Yes. Dynamics and expression map to standard MIDI CC1 and CC11, so hardware fade
 Cinesamples and Cinewinds are trademarks of Cinesamples, Inc. Kontakt and Native Access are trademarks of Native Instruments GmbH. This page is an unofficial quick-start reference and is not affiliated with either company.
 
 <!-- m:e243b6eae5 -->
+
